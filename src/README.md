@@ -153,7 +153,7 @@ Tests include:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/business-enquiry-form.git
+git clone https://github.com/chuks2274/business-enquiry-form.git
 ```
 
 ### Navigate into the project
