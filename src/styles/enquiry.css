@@ -1,0 +1,167 @@
+/* ==============================
+   Global Reset
+============================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ==============================
+   Main Container
+============================== */
+
+.enquiry-container {
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+
+/* ==============================
+   Card Styling
+============================== */
+
+.enquiry-card {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.enquiry-card .card-body {
+  background: #fff;
+}
+
+
+/* ==============================
+   Header Section
+============================== */
+
+.enquiry-header {
+  background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+  color: #fff;
+  padding: 2rem;
+}
+
+.enquiry-header h2 {
+  font-weight: 700;
+}
+
+
+/* ==============================
+   Form Styling
+============================== */
+
+.form-label {
+  font-weight: 600;
+  color: #495057;
+}
+
+.form-control,
+.form-select {
+  min-height: 48px;
+  border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+textarea.form-control {
+  min-height: 140px;
+  resize: none;
+}
+
+.form-check-label {
+  cursor: pointer;
+}
+
+
+/* ==============================
+   Divider
+============================== */
+
+hr {
+  margin: 2rem 0;
+}
+
+
+/* ==============================
+   Button Styling
+============================== */
+
+.btn-primary {
+  padding: 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+
+/* ==============================
+   Success Message
+============================== */
+
+.success-alert-wrapper {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 600px;
+  z-index: 9999;
+}
+
+.success-alert-wrapper .alert {
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  border-radius: 10px;
+}
+
+
+/* ==============================
+   Custom Scrollbar
+============================== */
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #9ca3af transparent;
+}
+
+
+/* ==============================
+   Responsive Design
+============================== */
+
+@media (max-width: 768px) {
+  .enquiry-header {
+    padding: 1.5rem;
+  }
+
+  .enquiry-card .card-body {
+    padding: 1.5rem;
+  }
+
+  .success-alert-wrapper {
+    width: 90%;
+  }
+}
